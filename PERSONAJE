@@ -1,0 +1,45 @@
+package poo;
+
+public abstract class personaje implements interfa {
+
+	protected String nombre;
+	private int pv;
+
+	public personaje(String nombre, int pv) {
+		this.nombre = nombre;
+		this.pv = pv;
+
+	}
+
+//Alt + Shift + S y despues la letra R
+
+	public String getNombre() {
+		return nombre;
+	}
+
+	public void setNombre(String nombre) {
+		this.nombre = nombre;
+	}
+
+	public int getPv() {
+		return pv;
+	}
+
+	public void setPv(int pv) {
+		this.pv = pv;
+	}
+
+//	muestra la vida
+	public void mostrarInfo() {
+
+		System.out.println("la vida es: " + pv);
+
+	}
+
+//	esta clase no tiene codigo porq cd clase hija 
+//	se va a encargar de ponerle su propia funcion 
+	public void habilidadE() {
+
+	}
+
+}
