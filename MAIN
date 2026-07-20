@@ -1,5 +1,5 @@
 package poo;
-
+//en el main creo los objetos y llamo a los metodos de cada uno 
 public class main {
 
 	public static void main(String[] args) {
@@ -19,6 +19,11 @@ public class main {
 		p2.mostrarInfo();
 		p2.habilidadE();
 		p2.atacar();
+		
+		p3.mostrarInfo();
+		p3.habilidadE();
+		p3.atacar();
+		p3.mostrarFuerza();
 	}
 
 }
