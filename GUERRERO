@@ -28,7 +28,6 @@ public class guerrero extends personaje implements interfa {
 		System.out.println("ataque de espada");
 		System.out.println();
 	}
-	@Override
 	public void mostrarFuerza() {
 
 		System.out.println("Fuerza: " + fuerza);
