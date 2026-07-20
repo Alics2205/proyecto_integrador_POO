@@ -1,0 +1,24 @@
+package poo;
+
+public class main {
+
+	public static void main(String[] args) {
+
+		personaje p1 = new guerrero("flor", 80, 100);
+		personaje p2 = new mago("kiko", 100);
+		guerrero p3 = new guerrero("Thor", 100, 50);
+
+		p1.mostrarInfo();
+		p1.habilidadE();
+//		para poder usar atacra osea el metodo dentro de la interface 
+//		tengo que usar:
+//		public "abstract" class Personaje implements Atacante {
+//		en la clase padre(en este caso)
+		p1.atacar();
+
+		p2.mostrarInfo();
+		p2.habilidadE();
+		p2.atacar();
+	}
+
+}
