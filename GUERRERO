@@ -1,0 +1,37 @@
+package poo;
+
+public class guerrero extends personaje implements interfa {
+
+	private int fuerza;
+
+	public guerrero(String nombre, int pv, int fuerza) {
+		super(nombre, pv);
+
+		this.fuerza = fuerza;
+	}
+//	le asigno una fucion especial a "mostrarInfo"
+//	osea polimorfismo = a UN metodo se le asignan varias funciones dependiendo la clase
+
+	@Override
+	public void mostrarInfo() {
+		System.out.println("\bGUERRERO:" + nombre);
+		System.out.println();
+	}
+
+	public void habilidadE() {
+		System.out.println("golpe giratorio");
+		System.out.println();
+	}
+
+	@Override
+	public void atacar() {
+		System.out.println("ataque de espada");
+		System.out.println();
+	}
+	@Override
+	public void mostrarFuerza() {
+
+		System.out.println("Fuerza: " + fuerza);
+
+	}
+}
