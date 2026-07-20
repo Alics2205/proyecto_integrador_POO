@@ -1,0 +1,28 @@
+package poo;
+
+public class mago extends personaje implements interfa {
+
+	public mago(String nombre, int pv) {
+		super(nombre, pv);
+	}
+ @Override
+	public void mostrarInfo () {
+		System.out.println("\bMAGO: "+ nombre );
+		System.out.println();
+	    System.out.println("salud:\t" + getPv());
+	    System.out.println();
+	}
+	
+	public void habilidadE () {
+		System.out.println("bola de fuego");
+	System.out.println();
+	}
+	
+	@Override
+	public void atacar () {
+		System.out.println("ataque magico");
+	
+	
+	}
+	
+}
